@@ -6,6 +6,7 @@
 	"scripts": {
 		"typecheck": "bun check",
 		"dev": "bun --watch src/server.ts",
+		"check": "biome check",
 		"check:write": "biome check --write .",
 		"lint": "biome lint",
 		"format": "biome format --write"
