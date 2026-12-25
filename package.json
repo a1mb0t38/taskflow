@@ -6,7 +6,9 @@
 	"scripts": {
 		"typecheck": "bun check",
 		"dev": "bun --watch src/server.ts",
-		"check:write": "biome check --write ."
+		"check:write": "biome check --write .",
+		"lint": "biome lint",
+		"format": "biome format --write"
 	},
 	"devDependencies": {
 		"@biomejs/biome": "2.6.12",
