@@ -48,3 +48,7 @@ export const updateUser =async (id:number, payload: any) =>{
     return { ok: true as const, data: updated }
      
 }
+
+export const deleteuser = (id: number) =>{
+    return userRepository.remove(id)
+}
