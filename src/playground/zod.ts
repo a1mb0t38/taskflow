@@ -1,4 +1,4 @@
-// import { z } from "zod"
+import { z } from "zod"
 
 import { createUserSchema } from "../modules/user/user.validation";
 
@@ -14,10 +14,14 @@ import { createUserSchema } from "../modules/user/user.validation";
 
 
 const result = createUserSchema.safeParse({
-    name: "      Rahim",
+    name: "      ",
     age: 24,
     email: "RAHIM@gmail.com",
     role: "ADMIN"
 })
+if(!result.success){
+    console.log("message:", result.error.issues[0]?.message);
+    console.log("error:", z.flattenError(result.error));
+}
 
 console.log(result);
